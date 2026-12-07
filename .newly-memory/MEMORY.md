@@ -1,0 +1,1 @@
+- [ProofVault scope](proofvault-scope.md): local-first, no accounts; demo seeding via demoSeeded flag
